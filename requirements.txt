@@ -160,7 +160,7 @@ pydantic==2.10.6
     #   pydantic-graph
 pydantic-ai==0.0.30
     # via dev-ai (pyproject.toml)
-pydantic-ai-slim==0.0.30
+pydantic-ai-slim==1.56.0
     # via
     #   dev-ai (pyproject.toml)
     #   pydantic-ai
