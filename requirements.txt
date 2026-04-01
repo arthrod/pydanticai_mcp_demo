@@ -170,7 +170,7 @@ pydantic-core==2.27.2
     #   pydantic
 pydantic-graph==0.0.30
     # via pydantic-ai-slim
-pygments==2.19.1
+pygments==2.20.0
     # via rich
 python-dateutil==2.9.0.post0
     # via mistralai
