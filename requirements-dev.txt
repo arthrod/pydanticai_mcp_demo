@@ -149,7 +149,7 @@ protobuf==5.29.3
     #   googleapis-common-protos
     #   logfire
     #   opentelemetry-proto
-pyasn1==0.6.1
+pyasn1==0.6.3
     # via
     #   pyasn1-modules
     #   rsa
