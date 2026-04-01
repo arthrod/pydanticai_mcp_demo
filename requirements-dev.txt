@@ -144,7 +144,7 @@ pluggy==1.5.0
     # via pytest
 primp==0.14.0
     # via duckduckgo-search
-protobuf==5.29.3
+protobuf==5.29.6
     # via
     #   googleapis-common-protos
     #   logfire
