@@ -137,7 +137,7 @@ packaging==24.2
     #   opentelemetry-instrumentation
 primp==0.14.0
     # via duckduckgo-search
-protobuf==5.29.3
+protobuf==5.29.6
     # via
     #   googleapis-common-protos
     #   logfire
