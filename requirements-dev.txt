@@ -236,7 +236,7 @@ typing-extensions==4.12.2
     #   typing-inspect
 typing-inspect==0.9.0
     # via mistralai
-urllib3==2.3.0
+urllib3==2.6.3
     # via
     #   requests
     #   types-requests
