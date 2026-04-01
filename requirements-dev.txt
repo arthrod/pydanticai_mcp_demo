@@ -191,7 +191,7 @@ python-dotenv==1.0.1
     # via dotenv
 pyyaml==6.0.2
     # via huggingface-hub
-requests==2.32.3
+requests==2.33.0
     # via
     #   cohere
     #   huggingface-hub
