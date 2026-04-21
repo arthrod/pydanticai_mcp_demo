@@ -99,7 +99,7 @@ logfire-api==3.6.4
     # via
     #   pydantic-ai-slim
     #   pydantic-graph
-lxml==5.3.1
+lxml==6.1.0
     # via duckduckgo-search
 markdown-it-py==3.0.0
     # via rich
